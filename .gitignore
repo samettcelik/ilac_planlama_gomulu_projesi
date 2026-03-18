@@ -13,3 +13,11 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Generated secrets — never commit these
+tools/secrets.env
+secrets.env
+
+# Python bytecode
+__pycache__/
+*.pyc
